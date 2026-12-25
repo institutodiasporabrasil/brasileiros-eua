@@ -77,15 +77,6 @@ async function main() {
   document.getElementById("statUpdated").textContent = upD ? `${upD}/${upM}/${upY}` : "–";
   document.getElementById("sourceNote").textContent = `Fonte dos dados: ${dataset.source}`;
 
-  // ---- theme toggle ----------------------------------------------------
-  const themeToggle = document.getElementById("themeToggle");
-  themeToggle.addEventListener("click", () => {
-    const root = document.documentElement;
-    const current = root.getAttribute("data-theme");
-    root.setAttribute("data-theme", current === "dark" ? "light" : "dark");
-    renderAll(); // colors depend on CSS vars resolved at draw time
-  });
-
   // ---- tooltip helper ----------------------------------------------------
   const tooltipEl = document.getElementById("tooltip");
   function showTooltip(x, y, html) {

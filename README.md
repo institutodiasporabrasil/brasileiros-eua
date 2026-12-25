@@ -94,7 +94,7 @@ automática dos dados aparece no site sem nenhum passo extra.
 ```
 
 Incorporado (dentro de um iframe, ou com `?embed=1` na URL), o dashboard
-esconde o próprio logo, o título e o botão de tema, e fica sempre no tema claro.
+esconde o próprio logo e o título.
 
 ## Publicando no GitHub Pages
 
